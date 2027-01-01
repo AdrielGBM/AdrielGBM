@@ -4,7 +4,7 @@ Soy Ingeniero en Informática y desarrollador full stack. Trabajo sobre todo con
 
 Me apasiona la tecnología y cómo puede mejorar la vida de las personas. Disfruto aprender de diversas materias e integrarlas en proyectos. ¡Los desafíos son bienvenidos!
 
-## Mi proyecto principal: [telar](https://github.com/AdrielGBM/telar)
+## Mi proyecto principal: [Telar](https://github.com/AdrielGBM/telar)
 
 Un framework de código abierto en Rust para crear interfaces de usuario. Tiene su propio lenguaje de plantillas, dibuja la interfaz sin depender de un navegador y funciona en escritorio, web, terminal y Android.
 
