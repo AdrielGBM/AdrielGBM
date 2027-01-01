@@ -13,8 +13,10 @@ Está en una etapa temprana y su API todavía cambia. Puedes [ver el código](ht
 ## Tecnologías que uso
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <img src="assets/stack-light.svg" width="640" alt="Lenguajes: TypeScript, Rust, Elixir, Nix; Front-end: React, Vite, TanStack, Redux, Tailwind CSS, Three.js; Back-end: NestJS, Phoenix, PostgreSQL, Supabase, TypeORM; Herramientas: Git, GitHub Actions, Docker, Google Cloud, Cloudflare, Vitest">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/stack-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-wide-dark.svg">
+  <img src="assets/stack-wide-light.svg" width="100%" alt="Lenguajes: TypeScript, Rust, Elixir, Nix; Front-end: React, Vite, TanStack, Redux, Tailwind CSS, Three.js; Back-end: NestJS, Phoenix, PostgreSQL, Supabase, TypeORM; Herramientas: Git, GitHub Actions, Docker, Google Cloud, Cloudflare, Vitest">
 </picture>
 
 ## Encuéntrame en
