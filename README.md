@@ -21,4 +21,4 @@ Está en una etapa temprana y su API todavía cambia. Puedes [ver el código](ht
 
 ## Encuéntrame en
 
-[LinkedIn](https://www.linkedin.com/in/adrielgbm)
+[adrielgbm.dev](https://adrielgbm.dev) · [LinkedIn](https://www.linkedin.com/in/adrielgbm)
